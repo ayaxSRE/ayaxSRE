@@ -9,39 +9,39 @@
         font-family="Segoe UI, sans-serif">Wakatime Stats</text>
   <g clip-path="url(#barclip)">
     <rect x="32" y="70" width="876" height="16" fill="#292e42"/>
-    <rect x="32.0" y="70" width="358.8" height="16" fill="#7aa2f7"/><rect x="390.8" y="70" width="342.6" height="16" fill="#bb9af7"/><rect x="733.3" y="70" width="40.8" height="16" fill="#7aa2f7"/><rect x="774.2" y="70" width="40.5" height="16" fill="#7dcfff"/><rect x="814.7" y="70" width="23.8" height="16" fill="#565f89"/><rect x="838.5" y="70" width="16.1" height="16" fill="#e0af68"/><rect x="854.6" y="70" width="9.4" height="16" fill="#73daca"/><rect x="864.0" y="70" width="8.4" height="16" fill="#e0af68"/><rect x="872.4" y="70" width="5.4" height="16" fill="#7aa2f7"/><rect x="877.9" y="70" width="5.1" height="16" fill="#9ece6a"/><rect x="882.9" y="70" width="4.6" height="16" fill="#e0af68"/><rect x="887.5" y="70" width="4.5" height="16" fill="#73daca"/><rect x="892.0" y="70" width="3.4" height="16" fill="#565f89"/><rect x="895.4" y="70" width="2.6" height="16" fill="#565f89"/><rect x="898.0" y="70" width="2.1" height="16" fill="#f7768e"/><rect x="900.1" y="70" width="2.1" height="16" fill="#e0af68"/><rect x="902.2" y="70" width="1.1" height="16" fill="#565f89"/><rect x="903.4" y="70" width="1.1" height="16" fill="#73daca"/><rect x="904.4" y="70" width="1.0" height="16" fill="#bb9af7"/><rect x="905.4" y="70" width="0.9" height="16" fill="#e0af68"/><rect x="906.2" y="70" width="0.7" height="16" fill="#73daca"/><rect x="906.9" y="70" width="0.7" height="16" fill="#73daca"/><rect x="907.6" y="70" width="0.3" height="16" fill="#f7768e"/><rect x="907.9" y="70" width="0.1" height="16" fill="#7dcfff"/>
+    <rect x="32.0" y="70" width="353.9" height="16" fill="#7aa2f7"/><rect x="385.9" y="70" width="343.7" height="16" fill="#bb9af7"/><rect x="729.6" y="70" width="40.9" height="16" fill="#7aa2f7"/><rect x="770.5" y="70" width="40.3" height="16" fill="#7dcfff"/><rect x="810.8" y="70" width="24.9" height="16" fill="#565f89"/><rect x="835.7" y="70" width="16.1" height="16" fill="#e0af68"/><rect x="851.8" y="70" width="10.3" height="16" fill="#73daca"/><rect x="862.2" y="70" width="8.2" height="16" fill="#e0af68"/><rect x="870.4" y="70" width="7.1" height="16" fill="#9ece6a"/><rect x="877.5" y="70" width="5.3" height="16" fill="#7aa2f7"/><rect x="882.9" y="70" width="4.5" height="16" fill="#e0af68"/><rect x="887.3" y="70" width="4.4" height="16" fill="#73daca"/><rect x="891.7" y="70" width="3.3" height="16" fill="#565f89"/><rect x="895.0" y="70" width="3.0" height="16" fill="#565f89"/><rect x="898.0" y="70" width="2.1" height="16" fill="#f7768e"/><rect x="900.1" y="70" width="2.0" height="16" fill="#e0af68"/><rect x="902.1" y="70" width="1.1" height="16" fill="#73daca"/><rect x="903.3" y="70" width="1.1" height="16" fill="#565f89"/><rect x="904.4" y="70" width="1.0" height="16" fill="#bb9af7"/><rect x="905.4" y="70" width="0.9" height="16" fill="#e0af68"/><rect x="906.2" y="70" width="0.7" height="16" fill="#73daca"/><rect x="906.9" y="70" width="0.7" height="16" fill="#73daca"/><rect x="907.6" y="70" width="0.3" height="16" fill="#f7768e"/><rect x="907.9" y="70" width="0.1" height="16" fill="#7dcfff"/>
   </g>
   
     <circle cx="38" cy="120" r="6" fill="#7aa2f7"/>
     <text x="54" y="125" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">TypeScript - 234 hrs 10 mins</text>
+          font-family="Segoe UI, sans-serif">TypeScript - 236 hrs 37 mins</text>
     <circle cx="38" cy="154" r="6" fill="#bb9af7"/>
     <text x="54" y="159" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">Kotlin - 223 hrs 37 mins</text>
+          font-family="Segoe UI, sans-serif">Kotlin - 229 hrs 50 mins</text>
     <circle cx="38" cy="188" r="6" fill="#7aa2f7"/>
     <text x="54" y="193" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">Python - 26 hrs 38 mins</text>
+          font-family="Segoe UI, sans-serif">Python - 27 hrs 20 mins</text>
     <circle cx="38" cy="222" r="6" fill="#7dcfff"/>
     <text x="54" y="227" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">JSON - 26 hrs 24 mins</text>
+          font-family="Segoe UI, sans-serif">JSON - 26 hrs 56 mins</text>
     <circle cx="38" cy="256" r="6" fill="#565f89"/>
     <text x="54" y="261" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">Markdown - 15 hrs 32 mins</text>
+          font-family="Segoe UI, sans-serif">Markdown - 16 hrs 37 mins</text>
     <circle cx="38" cy="290" r="6" fill="#e0af68"/>
     <text x="54" y="295" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">JavaScript - 10 hrs 32 mins</text>
+          font-family="Segoe UI, sans-serif">JavaScript - 10 hrs 46 mins</text>
     <circle cx="38" cy="324" r="6" fill="#73daca"/>
     <text x="54" y="329" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">TOML - 6 hrs 6 mins</text>
+          font-family="Segoe UI, sans-serif">TOML - 6 hrs 56 mins</text>
     <circle cx="38" cy="358" r="6" fill="#e0af68"/>
     <text x="54" y="363" fill="#a9b1d6" font-size="15"
           font-family="Segoe UI, sans-serif">HTML - 5 hrs 29 mins</text>
-    <circle cx="38" cy="392" r="6" fill="#7aa2f7"/>
+    <circle cx="38" cy="392" r="6" fill="#9ece6a"/>
     <text x="54" y="397" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">Groovy - 3 hrs 32 mins</text>
-    <circle cx="38" cy="426" r="6" fill="#9ece6a"/>
+          font-family="Segoe UI, sans-serif">Bash - 4 hrs 46 mins</text>
+    <circle cx="38" cy="426" r="6" fill="#7aa2f7"/>
     <text x="54" y="431" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">Bash - 3 hrs 19 mins</text>
+          font-family="Segoe UI, sans-serif">Groovy - 3 hrs 32 mins</text>
     <circle cx="38" cy="460" r="6" fill="#e0af68"/>
     <text x="54" y="465" fill="#a9b1d6" font-size="15"
           font-family="Segoe UI, sans-serif">Git Config - 2 hrs 58 mins</text>
@@ -54,22 +54,22 @@
           font-family="Segoe UI, sans-serif">CMake - 2 hrs 14 mins</text>
     <circle cx="486" cy="154" r="6" fill="#565f89"/>
     <text x="502" y="159" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">Other - 1 hr 42 mins</text>
+          font-family="Segoe UI, sans-serif">Other - 2 hrs</text>
     <circle cx="486" cy="188" r="6" fill="#f7768e"/>
     <text x="502" y="193" fill="#a9b1d6" font-size="15"
           font-family="Segoe UI, sans-serif">C++ - 1 hr 23 mins</text>
     <circle cx="486" cy="222" r="6" fill="#e0af68"/>
     <text x="502" y="227" fill="#a9b1d6" font-size="15"
           font-family="Segoe UI, sans-serif">Java - 1 hr 22 mins</text>
-    <circle cx="486" cy="256" r="6" fill="#565f89"/>
+    <circle cx="486" cy="256" r="6" fill="#73daca"/>
     <text x="502" y="261" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">Text - 45 mins</text>
-    <circle cx="486" cy="290" r="6" fill="#73daca"/>
+          font-family="Segoe UI, sans-serif">Prisma - 46 mins</text>
+    <circle cx="486" cy="290" r="6" fill="#565f89"/>
     <text x="502" y="295" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">Prisma - 41 mins</text>
+          font-family="Segoe UI, sans-serif">Text - 45 mins</text>
     <circle cx="486" cy="324" r="6" fill="#bb9af7"/>
     <text x="502" y="329" fill="#a9b1d6" font-size="15"
-          font-family="Segoe UI, sans-serif">CSS - 36 mins</text>
+          font-family="Segoe UI, sans-serif">CSS - 37 mins</text>
     <circle cx="486" cy="358" r="6" fill="#e0af68"/>
     <text x="502" y="363" fill="#a9b1d6" font-size="15"
           font-family="Segoe UI, sans-serif">GitIgnore file - 33 mins</text>
